@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agenthub"
+version = "0.1.0"
+description = "An internal enterprise AI assistant built with the OpenAI Agents SDK."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Maimon Jacob" }]
+dependencies = [
+    "aiosqlite>=0.20,<1",
+    "fastapi>=0.115,<1",
+    "google-api-python-client>=2.160,<3",
+    "google-auth-httplib2>=0.2,<1",
+    "google-auth-oauthlib>=1.2,<2",
+    "httpx>=0.28,<1",
+    "openai-agents>=0.6,<1",
+    "pydantic-settings>=2.7,<3",
+    "streamlit>=1.41,<2",
+    "uvicorn[standard]>=0.34,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3,<9",
+    "pytest-asyncio>=0.25,<1",
+    "pytest-cov>=6,<8",
+    "ruff>=0.9,<1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agenthub"]
+
+[tool.pytest.ini_options]
+addopts = "-q --cov=agenthub --cov-report=term-missing"
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]

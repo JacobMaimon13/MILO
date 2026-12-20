@@ -1,0 +1,17 @@
+---
+description: Engineering rules for the AgentHub enterprise assistant
+alwaysApply: true
+---
+
+# AgentHub engineering rules
+
+- Keep transport, agent orchestration, tools, services, and repositories separate.
+- Use Python 3.12 type hints and concise docstrings for public interfaces.
+- Business logic must be testable without an OpenAI API key or network access.
+- Read secrets only from environment variables. Never log, hard-code, commit, or return secrets.
+- Verify OpenAI Agents SDK interfaces against official documentation before changing SDK code.
+- Treat tool input as untrusted: validate it, use bounded results, and return safe errors.
+- Keep Phase 1 single-agent. Future integrations belong behind explicit adapter interfaces.
+- Add or update tests for behavior changes and run Ruff and Pytest before handoff.
+- Maintain Windows PowerShell instructions alongside any cross-platform commands.
+- Never commit, push, create a remote, or publish without explicit user approval.

@@ -1,0 +1,24 @@
+services:
+  api:
+    build: .
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      AGENTHUB_DATABASE_PATH: /app/state/agenthub.db
+    ports:
+      - "8000:8000"
+    volumes:
+      - agenthub-state:/app/state
+
+  ui:
+    build: .
+    command: ["python", "-m", "streamlit", "run", "ui/app.py", "--server.address=0.0.0.0"]
+    environment:
+      AGENTHUB_API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+
+volumes:
+  agenthub-state:

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "DOC-HR-001",
+    "title": "Remote Work and Hybrid Attendance Policy",
+    "department": "HR",
+    "content": "Employees may work remotely up to three days per week with manager approval. Teams designate two shared collaboration days each week. Employees working outside their home country must contact People Operations before travel because tax and security rules may apply. Home-office equipment reimbursements are limited to $500 once every three years.",
+    "updated_at": "2026-09-15",
+    "source": "People Portal / Policies / Remote Work"
+  },
+  {
+    "id": "DOC-HR-002",
+    "title": "Annual Leave and Time Off",
+    "department": "HR",
+    "content": "Full-time employees receive 22 days of paid annual leave each calendar year. Requests for three or more consecutive days should be submitted at least two weeks in advance. Managers approve requests in the People Portal. Up to five unused days may carry into the next calendar year and must be used by March 31.",
+    "updated_at": "2026-10-01",
+    "source": "People Portal / Benefits / Time Off"
+  },
+  {
+    "id": "DOC-IT-001",
+    "title": "IT Security and Incident Reporting",
+    "department": "IT",
+    "content": "Report suspected phishing, lost devices, exposed credentials, or unusual account activity immediately through the Security Hotline in the service desk. Do not forward suspicious messages. Disconnect a compromised device from the network but do not power it off. Security will acknowledge priority incidents within 15 minutes.",
+    "updated_at": "2026-11-20",
+    "source": "IT Knowledge Base / Security / Incident Response"
+  },
+  {
+    "id": "DOC-FIN-001",
+    "title": "Business Expense Reimbursement",
+    "department": "Finance",
+    "content": "Submit business expenses within 30 days using the Expense Portal. Receipts are required for individual items over $25. Manager approval is required for all travel, and Finance approval is required before booking international travel. Reimbursements are normally included in the next payroll cycle after approval.",
+    "updated_at": "2026-08-12",
+    "source": "Finance Hub / Expenses / Reimbursement"
+  },
+  {
+    "id": "DOC-ENG-001",
+    "title": "Production Change Management",
+    "department": "Engineering",
+    "content": "Production changes require a reviewed pull request, passing automated checks, an owner, a rollback plan, and a linked change ticket. High-risk changes require approval from the on-call lead. Emergency changes may use the expedited path but must receive retrospective review within one business day.",
+    "updated_at": "2026-12-01",
+    "source": "Engineering Handbook / Operations / Change Management"
+  }
+]

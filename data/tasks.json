@@ -1,0 +1,82 @@
+[
+  {
+    "id": "TASK-101",
+    "title": "Review Q4 access audit",
+    "description": "Validate privileged access findings with system owners.",
+    "assignee": "Avery Chen",
+    "status": "in_progress",
+    "priority": "critical",
+    "due_date": "2026-12-18",
+    "project": "Security Compliance"
+  },
+  {
+    "id": "TASK-102",
+    "title": "Update onboarding checklist",
+    "description": "Add the new device-enrollment and security training steps.",
+    "assignee": "Jordan Lee",
+    "status": "todo",
+    "priority": "medium",
+    "due_date": "2026-12-22",
+    "project": "Employee Experience"
+  },
+  {
+    "id": "TASK-103",
+    "title": "Resolve payroll export mismatch",
+    "description": "Reconcile the November payroll export totals.",
+    "assignee": "Morgan Patel",
+    "status": "blocked",
+    "priority": "high",
+    "due_date": "2026-12-17",
+    "project": "Finance Operations"
+  },
+  {
+    "id": "TASK-104",
+    "title": "Publish API reliability dashboard",
+    "description": "Release the service-level dashboard to engineering teams.",
+    "assignee": "Avery Chen",
+    "status": "todo",
+    "priority": "high",
+    "due_date": "2026-12-20",
+    "project": "Platform Reliability"
+  },
+  {
+    "id": "TASK-105",
+    "title": "Archive legacy expense forms",
+    "description": "Move superseded forms to the Finance archive.",
+    "assignee": "Morgan Patel",
+    "status": "done",
+    "priority": "low",
+    "due_date": "2026-12-10",
+    "project": "Finance Operations"
+  },
+  {
+    "id": "TASK-106",
+    "title": "Run incident response exercise",
+    "description": "Facilitate the quarterly phishing response tabletop.",
+    "assignee": "Sam Rivera",
+    "status": "in_progress",
+    "priority": "high",
+    "due_date": "2026-12-19",
+    "project": "Security Compliance"
+  },
+  {
+    "id": "TASK-107",
+    "title": "Collect remote work survey results",
+    "description": "Summarize responses and identify recurring themes.",
+    "assignee": "Jordan Lee",
+    "status": "in_progress",
+    "priority": "medium",
+    "due_date": "2027-01-08",
+    "project": "Employee Experience"
+  },
+  {
+    "id": "TASK-108",
+    "title": "Document rollback procedure",
+    "description": "Add rollback examples for the deployment handbook.",
+    "assignee": "Sam Rivera",
+    "status": "todo",
+    "priority": "medium",
+    "due_date": "2026-12-23",
+    "project": "Platform Reliability"
+  }
+]
