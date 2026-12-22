@@ -1,4 +1,4 @@
-# MILO
+# MILO · My Intelligent Life Organizer
 
 MILO stands for My Intelligent Life Organizer. It is a portfolio-ready assistant whose
 goal is one place that can tell you who reached out, what is urgent, and what still

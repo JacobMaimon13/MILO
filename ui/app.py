@@ -32,7 +32,7 @@ SUGGESTIONS = {
 }
 
 st.set_page_config(
-    page_title="MILO",
+    page_title="MILO · My Intelligent Life Organizer",
     page_icon=str(LOGO_PATH),
     layout="centered",
 )
@@ -88,8 +88,7 @@ def render_message(item: dict[str, Any]) -> None:
 
 
 with st.sidebar:
-    st.markdown("### MILO")
-    st.caption("My Intelligent Life Organizer")
+    st.markdown("### MILO · My Intelligent Life Organizer")
     health = api_health()
     if health:
         st.badge("Ready to help", icon=":material/check_circle:", color="green")
@@ -130,10 +129,10 @@ with st.sidebar:
         st.rerun()
 
 with st.container(horizontal=True, vertical_alignment="center"):
-    st.image(str(LOGO_ANIMATION_PATH), width=88, alt="MILO")
+    st.image(str(LOGO_ANIMATION_PATH), width=88, alt="MILO · My Intelligent Life Organizer")
     with st.container():
-        st.title("Hi, I'm MILO")
-        st.caption("My Intelligent Life Organizer")
+        st.title("MILO · My Intelligent Life Organizer")
+        st.caption("Hi, I'm MILO")
 st.markdown(
     "Connect the channels you already use, such as Gmail, Drive, WhatsApp, and later Slack. "
     "Ask who reached out, what is urgent, and what still needs a reply. "

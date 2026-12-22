@@ -39,7 +39,7 @@ def create_app(
         yield
 
     app = FastAPI(
-        title="MILO API",
+        title="MILO · My Intelligent Life Organizer API",
         version="0.1.0",
         description="My Intelligent Life Organizer API.",
         lifespan=lifespan,
