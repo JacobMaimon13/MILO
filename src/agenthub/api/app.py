@@ -39,9 +39,9 @@ def create_app(
         yield
 
     app = FastAPI(
-        title="AgentHub API",
+        title="MILO API",
         version="0.1.0",
-        description="Internal enterprise AI assistant API.",
+        description="My Intelligent Life Organizer API.",
         lifespan=lifespan,
     )
     app.state.settings = settings

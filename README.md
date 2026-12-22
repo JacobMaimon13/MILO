@@ -1,11 +1,17 @@
-# AgentHub
+# MILO
 
-AgentHub is a portfolio-ready internal enterprise AI assistant. It gives employees one
-conversational entry point for company knowledge and work tasks while keeping agent
-orchestration, business logic, persistence, and user interfaces independently testable.
+MILO stands for My Intelligent Life Organizer. It is a portfolio-ready assistant whose
+goal is one place that can tell you who reached out, what is urgent, and what still
+needs a reply.
+
+Employees should be able to connect the channels they already use, such as Gmail,
+Google Drive, WhatsApp, and later Slack, then ask in one chat instead of checking each
+app separately. Company knowledge and open tasks stay available even before those
+channels are connected.
 
 The core assistant uses fictional company data and a single OpenAI Agents SDK agent.
-Gmail and Google Drive are optional per-user connectors. This is an MVP, not a
+Gmail and Google Drive are optional per-user connectors. WhatsApp support exists in
+code and stays optional. Slack is planned, not connected yet. This is an MVP, not a
 production authorization boundary.
 
 ## Features
@@ -79,8 +85,8 @@ new adapters instead of leaking vendor code through the application.
 Prerequisites: Python 3.12 and Git.
 
 ```powershell
-git clone <your-repository-url>
-Set-Location AgentHub
+git clone https://github.com/JacobMaimon13/MILO.git
+Set-Location MILO
 
 py -3.12 -m venv .venv
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
@@ -123,7 +129,7 @@ returns a clear configuration error until one is supplied.
 
 ## Optional: connect your own Gmail and Google Drive
 
-Gmail and Drive are optional. AgentHub still answers company-policy and task questions
+Gmail and Drive are optional. MILO still answers company-policy and task questions
 without them. Each person who clones the project connects **their own** Google account.
 Tokens stay on that machine and are never committed.
 
@@ -141,31 +147,31 @@ Tokens stay on that machine and are never committed.
 
 ### Example prompts that show the advantage
 
-These examples use the same chat box. The agent chooses company tools, Gmail, or Drive
-on its own.
+These examples use the same chat box. The agent chooses company tools and any
+connected channel on its own.
 
 ```text
-What is our remote work policy? Cite the source.
+Who reached out to me recently, and who is waiting for a reply?
 ```
 
 ```text
-Search my unread Gmail and summarize the subjects.
+What is urgent right now?
 ```
 
 ```text
-Find the onboarding file in Google Drive and quote the relevant section.
-```
-
-```text
-Compare our annual leave policy with the latest email about time off.
+Search my unread Gmail and summarize who wrote and what they need.
 ```
 
 ```text
 Show Avery Chen's high-priority tasks, then check Drive for the related project file.
 ```
 
-The advantage is one interface: company knowledge, personal inbox, and Drive files can
-be combined in a single answer, with tool activity visible under each reply.
+```text
+Compare our annual leave policy with the latest email about time off.
+```
+
+The advantage is one workplace assistant: connected channels, company knowledge, and
+open tasks can be combined in a single answer, with tool activity visible under each reply.
 
 ## Connect WhatsApp
 
@@ -235,7 +241,7 @@ storage, backups, and an observability strategy.
 2. **Deterministic retrieval first.** Weighted lexical search is transparent and adequate
    for mock data. Semantic RAG should be introduced only with an evaluation set.
 3. **Two persistence concerns, one local database.** SDK sessions own conversation
-   history; AgentHub owns run/tool audit tables. Neither depends on UI state.
+   history; MILO owns run/tool audit tables. Neither depends on UI state.
 4. **Lifecycle hooks for monitoring.** Monitoring observes tools without adding logging
    responsibilities to business services.
 5. **Graceful missing credentials.** Local development, health checks, UI work, and tests
@@ -257,7 +263,7 @@ storage, backups, and an observability strategy.
 1. Authentication, RBAC, per-document permissions, and human approval gates
 2. Evaluation datasets, regression scoring, cost/latency dashboards, and redaction
 3. Semantic RAG with chunking, citations, and retrieval-quality evaluation
-4. GitHub adapter, plus production hardening for Gmail, Drive, and WhatsApp
+4. Slack adapter, plus production hardening for Gmail, Drive, and WhatsApp
 5. Trusted MCP servers with explicit allowlists and approval policies
 6. Workflow automation and multi-agent orchestration where evaluation proves value
 7. Production database, queues, secret management, and cloud deployment

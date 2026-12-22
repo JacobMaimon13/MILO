@@ -8,7 +8,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    """Validated AgentHub settings."""
+    """Validated MILO settings."""
 
     model_config = SettingsConfigDict(
         env_file=".env",

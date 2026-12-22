@@ -1,4 +1,4 @@
-"""Authorize AgentHub to read Gmail and Google Drive."""
+"""Authorize MILO to read Gmail and Google Drive."""
 
 from agenthub.config import get_settings
 from agenthub.integrations.google_auth import authorize_google

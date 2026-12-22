@@ -1,4 +1,4 @@
-"""HTTP routes for AgentHub."""
+"""HTTP routes for MILO."""
 
 import json
 from typing import Annotated

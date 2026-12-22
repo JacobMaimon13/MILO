@@ -1,4 +1,4 @@
-# AgentHub Phase 1 Implementation Plan
+# MILO Phase 1 Implementation Plan
 
 ## Objective
 

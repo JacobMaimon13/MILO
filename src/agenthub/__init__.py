@@ -1,3 +1,3 @@
-"""AgentHub enterprise assistant package."""
+"""MILO assistant package."""
 
 __version__ = "0.1.0"
